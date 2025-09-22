@@ -1,0 +1,17 @@
+uvicorn
+langchain
+langchain-community
+langchain-ollama
+sentence-transformers
+pydantic
+python-dotenv
+qdrant-client
+langchain-qdrant
+watchdog
+requests
+beautifulsoup4
+
+#to check if collection exists and thier status docker ps in terminal
+#uvicorn api.api:app --reload
+#scrapper >change link if want on the whole website run >cd>scripts>downloadpdf.py it only dttect pdf file and then run em,bed.py for generating those downloaded pdfs 
+#streamlit run scripts/ui.py for ui
